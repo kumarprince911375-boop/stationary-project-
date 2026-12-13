@@ -1,0 +1,6 @@
+{
+  "name": "PaperCraft — Stationery & Art Supplies",
+  "description": "Shop notebooks, writing instruments, geometry tools, art & craft supplies, office essentials, and school accessories with live inventory and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
